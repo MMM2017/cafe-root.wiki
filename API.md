@@ -20,12 +20,12 @@ All queries should go to addresses like `<local_server_ip>:<port>/api/<request_p
 ### Menu Actions
 
 - [menu](https://github.com/MMM2017/cafe-root/wiki/API-menu)
-- [menu/<id>](https://github.com/MMM2017/cafe-root/wiki/API-menu-id)
+- [menu/&lt;id&gt;](https://github.com/MMM2017/cafe-root/wiki/API-menu-id)
 
 ### Ordering Actions
 
 - [order](https://github.com/MMM2017/cafe-root/wiki/API-order)
-- [order/<id>](https://github.com/MMM2017/cafe-root/wiki/API-order-id)
+- [order/&lt;id&gt;](https://github.com/MMM2017/cafe-root/wiki/API-order-id)
 
 **TODO**
 
