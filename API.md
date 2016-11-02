@@ -14,14 +14,18 @@ All queries should go to addresses like `<local_server_ip>:<port>/api/<request_p
 
 ### Login/Logout Actions
 
-- [login](https://github.com/MMM2017/cafe-root/wiki)
-- [logout](https://github.com/MMM2017/cafe-root/wiki)
+- [login](https://github.com/MMM2017/cafe-root/wiki/API-login)
+- [logout](https://github.com/MMM2017/cafe-root/wiki/API-logout)
 
 ### Menu Actions
 
-**TODO**
+- [menu](https://github.com/MMM2017/cafe-root/wiki/API-menu)
+- [menu/<id>](https://github.com/MMM2017/cafe-root/wiki/API-menu-id)
 
 ### Ordering Actions
+
+- [order](https://github.com/MMM2017/cafe-root/wiki/API-order)
+- [order/<id>](https://github.com/MMM2017/cafe-root/wiki/API-order-id)
 
 **TODO**
 
@@ -35,7 +39,7 @@ Every error answer should be provided with this data:
 | `code`    | `string`  | Machine-readable error description                   |
 | `message` | `string`  | Human-readable error description to be shown to user |
 
-The errors that may occur during communication are listed below.
+The common errors that may occur during communication are listed below.
 
 ### Client Errors
 
