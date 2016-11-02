@@ -1,5 +1,6 @@
 ## `POST login`
-Type: *public*
+**Type**: *public*
+**Description**: tries to authorize user with given username-password combination.
 
 ### Parameters
 
@@ -10,9 +11,10 @@ Type: *public*
 
 ### Success Answer
 
-| Name       | Type      | Description     |
-|------------|-----------|-----------------|
-| `success`  | `boolean` | Always `true`   |
+| Name       | Type      | Description      |
+|------------|-----------|------------------|
+| `success`  | `boolean` | Always `true`    |
+| `role`     | `string`  | Role of the user |
 
 ### Errors
 
