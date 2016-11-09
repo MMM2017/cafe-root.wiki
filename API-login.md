@@ -11,10 +11,10 @@
 
 ### Success Answer
 
-| Name       | Type      | Description      |
-|------------|-----------|------------------|
-| `success`  | `boolean` | Always `true`    |
-| `role`     | `string`  | Role of the user |
+| Name       | Type      | Description                                     |
+|------------|-----------|-------------------------------------------------|
+| `success`  | `boolean` | Always `true`                                   |
+| `role`     | `string`  | Role of the user, either `'cook'` or `'waiter'` |
 
 ### Errors
 
