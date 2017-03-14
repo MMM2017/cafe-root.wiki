@@ -1,6 +1,6 @@
 # SmartCafe API
 
-Our application modules (clients and server) are communicating in local network using REST API, exposed by the server. Server should have the same local IP address to make communicating easier. Clients should use this IP by default, but let user to change it, somewhere like in 'Preferences' screen.
+Our application modules (clients and server) are communicating in local network using REST API, exposed by the server. Server should have constant local IP address to make communicating easier. Clients should use this IP by default, but let user to change it, somewhere like in 'Preferences' screen.
 
 ### API request types
 
